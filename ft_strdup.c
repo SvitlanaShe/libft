@@ -6,7 +6,7 @@
 /*   By: sviperna <sviperna@student.42berlin.de>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/17 18:37:24 by sviperna          #+#    #+#             */
-/*   Updated: 2026/12/17 19:20:55 by sviperna         ###   ########.fr       */
+/*   Updated: 2026/12/17 20:20:41 by sviperna         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,7 +18,7 @@ char	*ft_strdup(const char *s)
 	size_t	total;
 	int		i;
 
-	total = (sizeof(char)) * (ft_strlen(s)) + 1;
+	total = sizeof(char) * ft_strlen(s) + 1;
 	res = malloc(total);
 	if (!res)
 		return (NULL);
