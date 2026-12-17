@@ -6,7 +6,7 @@
 /*   By: sviperna <sviperna@student.42berlin.de>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 18:34:11 by sviperna          #+#    #+#             */
-/*   Updated: 2026/12/14 17:50:45 by sviperna         ###   ########.fr       */
+/*   Updated: 2026/12/16 22:26:23 by sviperna         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,6 +14,7 @@
 # define LIBFT_H
 # include <stdlib.h>
 # include <stddef.h>
+# include <limits.h>
 
 int		ft_isalpha(char c);
 int		ft_isdigit(int c);
