@@ -6,7 +6,7 @@
 #    By: sviperna <sviperna@student.42berlin.de>    +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/11/26 18:56:26 by sviperna          #+#    #+#              #
-#    Updated: 2026/12/17 21:25:10 by sviperna         ###   ########.fr        #
+#    Updated: 2026/12/19 23:05:29 by sviperna         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -35,7 +35,7 @@ ft_calloc.c \
 ft_strdup.c \
 ft_substr.c \
 ft_strjoin.c \
-#ft_strtrim.c \
+ft_strtrim.c \
 ft_split.c \
 ft_itoa.c \
 ft_strmapi.c \
