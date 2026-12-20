@@ -6,7 +6,7 @@
 /*   By: sviperna <sviperna@student.42berlin.de>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 19:21:01 by sviperna          #+#    #+#             */
-/*   Updated: 2026/11/28 20:22:06 by sviperna         ###   ########.fr       */
+/*   Updated: 2026/12/20 16:27:05 by sviperna         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,6 +15,8 @@ int	ft_strlen(char *s)
 	int	i;
 
 	i = 0;
+	if (!s)
+		return (0);
 	while (s[i])
 		i++;
 	return (i);
