@@ -6,16 +6,20 @@
 /*   By: sviperna <sviperna@student.42berlin.de>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 19:29:56 by sviperna          #+#    #+#             */
-/*   Updated: 2026/11/28 20:30:28 by sviperna         ###   ########.fr       */
+/*   Updated: 2026/12/20 17:22:47 by sviperna         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-void	*ft_memset(void *str, int c, int len)
+#include "libft.h"
+
+void	*ft_memset(void *str, int c, size_t len)
 {
 	unsigned char	*ptr;
-	int				i;
+	size_t			i;
 
 	i = 0;
+	if (!(unsigned char *)str)
+		return (NULL);
 	ptr = (unsigned char *)str;
 	while (len > i)
 		ptr[i++] = (unsigned char)c;

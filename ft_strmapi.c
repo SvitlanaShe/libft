@@ -6,7 +6,7 @@
 /*   By: sviperna <sviperna@student.42berlin.de>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/19 19:58:34 by sviperna          #+#    #+#             */
-/*   Updated: 2026/12/19 20:20:37 by sviperna         ###   ########.fr       */
+/*   Updated: 2026/12/20 18:00:16 by sviperna         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,8 +18,10 @@ char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 	size_t			len;
 	unsigned int	i;
 
-	if (!s || !f)
+	if (!s)
 		return (NULL);
+	if (!f)
+		return (ft_strdup(s));
 	len = ft_strlen(s);
 	res = malloc(sizeof(char) * (len + 1));
 	if (!res)

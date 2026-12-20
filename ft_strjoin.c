@@ -6,7 +6,7 @@
 /*   By: sviperna <sviperna@student.42berlin.de>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/17 21:02:17 by sviperna          #+#    #+#             */
-/*   Updated: 2026/12/20 16:29:54 by sviperna         ###   ########.fr       */
+/*   Updated: 2026/12/20 17:55:02 by sviperna         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,8 +21,10 @@ char	*ft_strjoin(char const *s1, char const *s2)
 	size_t	j;
 
 	j = 0;
-	if (!s1 || !s2)
-		return (NULL);
+	if (!s1)
+		return (ft_strdup(s2));
+	if (!s2)
+		return (ft_strdup(s1));
 	len1 = ft_strlen(s1);
 	len2 = ft_strlen(s2);
 	res = malloc(len1 + len2 + 1);
