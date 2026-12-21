@@ -4,7 +4,7 @@ This project has been created as part of the 42 curriculum by sviperna
 
 A custom C library reimplementing core standard library functions as part of the 42 curriculum.
 
-## Compilation
+## Instructions
 
 Clone the repository and run `make` at its root:
 
@@ -70,17 +70,7 @@ Tested against edge cases including empty strings, zero-length operations (n = 0
 
 All source files are compiled with the flags `-Wall -Wextra -Werror` and follow the 42 Norm.
 
-###### Instructions
-Include the header in your C source file and link `libft.a` during compilation:
-```c
-#include "libft.h"
-```
-
-```bash
-cc -Wall -Wextra -Werror main.c libft.a -o my_program
-```
-
-###### Resources
+##### Resources
 - Official manual pages (man 3 memmove, man 3 strlcpy, man 3 strlcat)
 - C language documentation on pointers, dynamic memory allocation, and linked lists
 - Project subject in the 42 intranet
