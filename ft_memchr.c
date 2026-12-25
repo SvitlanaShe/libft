@@ -11,20 +11,19 @@
 /* ************************************************************************** */
 
 #include "libft.h"
+#include <stdio.h>
 
 void	*ft_memchr(const void *s, int c, size_t n)
 {
-	size_t	i;
+	unsigned char	*ptr;
 
-	i = 0;
-	while (i < n)
+	ptr = (unsigned char *)s;
+	while (n > 0)
 	{
-		if (*(unsigned char *)s == (unsigned char)c)
-		{
-			return ((void *)s);
-		}
-		s++;
-		i++;
+		if (*ptr == (unsigned char)c)
+			return (ptr);
+		ptr++;
+		n--;
 	}
 	return (NULL);
 }
