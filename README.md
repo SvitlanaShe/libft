@@ -15,7 +15,7 @@ make fclean # removes object files and libft.a
 make re     # recompiles the library from scratch
 ```
 
-### Description: Library Contents
+### Description
 
 The library is divided into three parts:
 
@@ -74,3 +74,4 @@ All source files are compiled with the flags `-Wall -Wextra -Werror` and follow 
 - Official manual pages (man 3 memmove, man 3 strlcpy, man 3 strlcat)
 - C language documentation on pointers, dynamic memory allocation, and linked lists
 - Project subject in the 42 intranet
+- AI usage: used for clarifying C/edge-case behaviour, reviewing test cases, and practicing peer-review explanation; all code was written/adapted to Norminette and verified manually.
