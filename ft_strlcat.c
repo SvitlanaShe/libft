@@ -6,7 +6,7 @@
 /*   By: sviperna <sviperna@student.42berlin.de>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/28 21:06:14 by sviperna          #+#    #+#             */
-/*   Updated: 2026/11/28 21:58:35 by sviperna         ###   ########.fr       */
+/*   Updated: 2026/12/26 14:40:09 by sviperna         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,22 +14,15 @@
 
 size_t	ft_strlcat(char *dst, const char *src, size_t size)
 {
-	size_t	i;
-	size_t	dst_len;
-	size_t	src_len;
+	size_t	d;
+	size_t	s;
 
-	i = 0;
-	dst_len = ft_strlen(dst);
-	src_len = ft_strlen(src);
-	if (size == 0)
-		return (src_len);
-	if (size <= dst_len)
-		return (size + src_len);
-	while (src[i] != '\0' && (dst_len + i) < size - 1)
-	{
-		dst[dst_len + i] = src[i];
-		i++;
-	}
-	dst[dst_len + i] = '\0';
-	return (dst_len + src_len);
+	d = ft_strlen(dst);
+	s = ft_strlen(src);
+	if (!dst)
+		return (s);
+	if (size <= d)
+		return (size + s);
+	ft_strlcpy(dst + d, src, size - d);
+	return (d + s);
 }

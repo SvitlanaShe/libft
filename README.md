@@ -1,23 +1,14 @@
-_This project has been created as part of the 42 curriculum by sviperna_
+_This project has been created as part of the 42 curriculum by sviperna._
 
 # libft
 
 A custom C library reimplementing core standard library functions as part of the 42 curriculum.
 
-## Instructions
+## Description
 
-Clone the repository and run `make` at its root:
+`libft` is a custom C library reimplementing core standard library functions (`libc`) alongside utility functions and singly linked list helpers for the 42 curriculum.
 
-```bash
-make        # compiles source files and creates libft.a
-make clean  # removes object files (.o)
-make fclean # removes object files and libft.a
-make re     # recompiles the library from scratch
-```
-
-### Description
-
-The library is divided into three parts:
+Its goal is to build low-level C discipline—pointers, memory safety, edge-case handling, and Norm compliance—while producing a reusable static archive (`libft.a`) and public header (`libft.h`) for subsequent 42 projects.
 
 ### Part 1 - Libc Functions
 Reimplementations of standard C library functions (prefixed with `ft_`), following the behavior defined in their `man` pages:
@@ -60,18 +51,42 @@ typedef struct s_list
 - `ft_lstiter` - iterates through the list and applies a function to each node's content.
 - `ft_lstmap` - iterates through the list and creates a new list by applying a function to each node's content.
 
-#### Testing
-Tested against edge cases including empty strings, zero-length operations (n = 0), boundary buffer sizes, and overlapping memory regions (for ft_memmove), along with style checks.
+## Instructions
 
-##### Requirements
+Clone the repository and run `make` at its root:
+
+```bash
+make        # compiles source files and creates libft.a
+make clean  # removes object files (.o)
+make fclean # removes object files and libft.a
+make re     # recompiles the library from scratch
+```
+
+### Requirements
 - `cc` compiler
 - `make`
 - `ar` (used to archive object files into `libft.a`)
 
 All source files are compiled with the flags `-Wall -Wextra -Werror` and follow the 42 Norm.
 
-##### Resources
-- Official manual pages (man 3 memmove, man 3 strlcpy, man 3 strlcat)
+### Testing
+
+Tested manually against edge cases—including empty strings, zero-length operations (`n = 0`), boundary buffer sizes, overlapping memory regions (`ft_memmove`), and `norminette` checks—and with [Supreme-Tester-Libft](https://github.com/FranFrau/Supreme-Tester-Libft) placed alongside the `libft` directory:
+
+```bash
+# From the parent directory containing your libft/ folder
+git clone https://github.com/FranFrau/Supreme-Tester-Libft.git
+cd Supreme-Tester-Libft
+bash tester.sh
+```
+
+- Run `bash tester.sh`.
+- Make sure your project folder is named `libft` (or update `PATH_LIBFT` in `libft-war-machine/my_config.sh` if required).
+- Remove or `.gitignore` the tester folder before submitting your final repository.
+
+## Resources
+
+- Official manual pages
 - C language documentation on pointers, dynamic memory allocation, and linked lists
 - Project subject in the 42 intranet
 - AI usage: used for clarifying C/edge-case behaviour, reviewing test cases, and practicing peer-review explanation; all code was written/adapted to Norminette and verified manually.
